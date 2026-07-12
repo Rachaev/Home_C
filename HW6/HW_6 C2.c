@@ -1,18 +1,24 @@
 
 #include <stdio.h>
 
-int power (n, p)
-
-    for (int i = a; i <= 1000; power)
-    {
-    power = i^p;
+long long power(int n, int p)
+{
+    long long result = 1;
+    
+		for (int i = 0; i < p; i++)
+		{
+        result *= n;
+		}
+		return result;
 }
 
 int main()
 {
-	int power;
-	scanf ("%d %d\n", &n, &p);
-	printf ("%d", power);
-	
-	return 0;
+    int n, p;
+    
+    scanf("%d %d", &n, &p);
+    
+    printf("%lld\n", power(n, p));
+    
+    return 0;
 }
